@@ -1,0 +1,38 @@
+package me.WordBuilder;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Random;
+import java.util.Scanner;
+import java.util.Set;
+
+public class WordBuilder {
+
+public static String scramble(String word) {
+	ArrayList<Character>w=new ArrayList<>();
+	String scramble=" ";
+	char[] letter=word.toCharArray();
+	for(char e:letter) {
+		w.add(e);
+	Collections.shuffle(w);
+	StringBuilder sb=new StringBuilder();
+	sb.append(w);
+	scramble=sb.toString();
+	}
+	
+	return scramble;
+	
+	
+}
+	
+	
+	public static void main(String[] args) {
+
+System.out.println(scramble("hello"));
+		
+	}
+		
+}	
