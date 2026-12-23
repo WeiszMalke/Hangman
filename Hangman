@@ -1,1 +1,17 @@
+Public class Hangman{
 
+public Hangman(){
+private static final String LENGTH=4;
+private static Character guess;
+private static int tries=5;
+private static final String[] word={"hello","goodbye","bewell"};
+}
+public String pickaword(String word){
+String aword="";
+for(String w:word){
+aword=w;
+}
+return aword;
+}
+}
+}
