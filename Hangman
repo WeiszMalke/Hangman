@@ -13,5 +13,10 @@ aword=w;
 }
 return aword;
 }
+
+public static void main(String[] args){
+String l=pickaword(word);
+System.out.println(l);
+
 }
 }
